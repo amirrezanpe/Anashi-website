@@ -2,6 +2,26 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3RYBGDV1YQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3RYBGDV1YQ');
+  // Count demo-request and email clicks as leads
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('anashi-fomrs') !== -1) {
+      gtag('event', 'generate_lead', { lead_source: 'demo_form', link_text: (a.innerText || '').trim().slice(0, 60), page: location.pathname, transport_type: 'beacon' });
+    } else if (href.indexOf('mailto:') === 0) {
+      gtag('event', 'contact_email', { page: location.pathname, transport_type: 'beacon' });
+    }
+  }, true);
+</script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Anashi — AI Front Desk for Medical & Dental Clinics | Answer Every Call, Confirm Every Appointment</title>
 <meta name="description" content="Anashi answers your clinic's calls 24/7 in 7 languages, confirms appointments automatically, and cuts no-shows — so no patient slips through the cracks. HIPAA-ready. Live in 2–4 weeks.">
@@ -9,7 +29,11 @@
 <meta property="og:site_name" content="Anashi">
 <meta property="og:title" content="Anashi — AI Front Desk for Medical & Dental Clinics">
 <meta property="og:description" content="Every patient call answered. Every appointment confirmed. AI front desk in 7 languages, built for clinics.">
-<meta property="og:image" content="anashi-logo.png">
+<meta property="og:image" content="https://anashi.ai/social-preview-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://anashi.ai/">
+<meta name="twitter:image" content="https://anashi.ai/social-preview-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Anashi — AI Front Desk for Medical & Dental Clinics">
 <meta name="twitter:description" content="Every patient call answered. Every appointment confirmed. AI front desk in 7 languages, built for clinics.">
@@ -25,6 +49,7 @@
   "publisher": { "@type": "Organization", "name": "NashBoss Inc", "url": "https://www.nashboss.com", "email": "info@nashboss.com", "address": { "@type": "PostalAddress", "addressLocality": "Roseville", "addressRegion": "CA", "addressCountry": "US" } }
 }
 </script>
+<link rel="canonical" href="https://anashi.ai/">
 <link rel="icon" type="image/png" href="anashi-favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

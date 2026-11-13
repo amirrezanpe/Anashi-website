@@ -2,9 +2,42 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3RYBGDV1YQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3RYBGDV1YQ');
+  // Count demo-request and email clicks as leads
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('anashi-fomrs') !== -1) {
+      gtag('event', 'generate_lead', { lead_source: 'demo_form', link_text: (a.innerText || '').trim().slice(0, 60), page: location.pathname, transport_type: 'beacon' });
+    } else if (href.indexOf('mailto:') === 0) {
+      gtag('event', 'contact_email', { page: location.pathname, transport_type: 'beacon' });
+    }
+  }, true);
+</script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Plans &amp; Pricing — Anashi AI Front Desk | From $399/month</title>
 <meta name="description" content="Anashi plans for medical & dental clinics start at $399/month. Transparent, demo-first pricing tailored to your call volume — 2–3 recovered patients a month typically cover the plan.">
+<link rel="canonical" href="https://anashi.ai/pricing.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anashi">
+<meta property="og:title" content="Plans & Pricing — Anashi AI Front Desk">
+<meta property="og:description" content="Transparent plans for clinics, from $399/month. Inbound AI receptionist, reminder calls and follow-up in 7 languages.">
+<meta property="og:url" content="https://anashi.ai/pricing.html">
+<meta property="og:image" content="https://anashi.ai/social-preview-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Plans & Pricing — Anashi AI Front Desk">
+<meta name="twitter:description" content="Transparent plans for clinics, from $399/month. Inbound AI receptionist, reminder calls and follow-up in 7 languages.">
+<meta name="twitter:image" content="https://anashi.ai/social-preview-image.jpg">
 <link rel="icon" type="image/png" href="anashi-favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
