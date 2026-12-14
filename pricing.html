@@ -23,20 +23,20 @@
 </script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Plans &amp; Pricing — Anashi AI Front Desk | From $399/month</title>
-<meta name="description" content="Transparent Anashi plans for clinics: Starter $399, Growth $799, Pro $1,299 per month. Setup is free with an annual contract. AI receptionist, reminder calls and follow-up in 7 languages.">
+<title>Plans &amp; Pricing — Anashi AI Platform | From $399/month</title>
+<meta name="description" content="Anashi plans for clinics and multi-location practices: Starter $399, Growth $799, Pro $1,299, Enterprise from $2,000. Communications, CRM, Assistant, Automations, and Commerce — one platform.">
 <link rel="canonical" href="https://anashi.ai/pricing.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Anashi">
-<meta property="og:title" content="Plans & Pricing — Anashi AI Front Desk">
-<meta property="og:description" content="Transparent plans for clinics, from $399/month. Inbound AI receptionist, reminder calls and follow-up in 7 languages.">
+<meta property="og:title" content="Plans & Pricing — Anashi AI Platform">
+<meta property="og:description" content="Transparent plans for clinics, from $399/month. Communications, CRM, Assistant, Automations, and Commerce — one platform.">
 <meta property="og:url" content="https://anashi.ai/pricing.html">
 <meta property="og:image" content="https://anashi.ai/social-preview-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Plans & Pricing — Anashi AI Front Desk">
-<meta name="twitter:description" content="Transparent plans for clinics, from $399/month. Inbound AI receptionist, reminder calls and follow-up in 7 languages.">
+<meta name="twitter:title" content="Plans & Pricing — Anashi AI Platform">
+<meta name="twitter:description" content="Transparent plans for clinics, from $399/month. Communications, CRM, Assistant, Automations, and Commerce — one platform.">
 <meta name="twitter:image" content="https://anashi.ai/social-preview-image.jpg">
 <link rel="icon" type="image/png" href="anashi-favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,7 +46,7 @@
 <style>
 /* ── HERO ─────────────────────────────────── */
 #p-hero {
-  padding: 140px 52px 80px;
+  padding: 140px 52px 60px;
   max-width: 1200px; margin: 0 auto;
   text-align: center;
   position: relative;
@@ -74,41 +74,31 @@ h1.p-hero-h {
 }
 .p-hero-sub {
   font-size: 18px; line-height: 1.7;
-  color: var(--g500); max-width: 560px;
+  color: var(--g500); max-width: 620px;
   margin: 0 auto 28px;
 }
-.price-anchor {
-  display: inline-flex; align-items: center; gap: 18px;
-  background: var(--g50); border: 1px solid var(--g200);
-  border-radius: var(--r4); padding: 16px 28px;
-  margin-bottom: 14px;
-  flex-wrap: wrap; justify-content: center;
+.annual-banner {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 10px 22px; border-radius: 100px;
+  background: linear-gradient(90deg, rgba(0,114,255,.08), rgba(0,198,255,.08));
+  border: 1px solid rgba(0,114,255,.2);
+  font-size: 14px; font-weight: 600; color: var(--text);
+  margin-bottom: 32px;
 }
-.pa-main { font-size: 22px; font-weight: 800; color: var(--text); letter-spacing: -.3px; }
-.pa-main span { font-size: 14px; font-weight: 500; color: var(--g500); }
-.pa-sep { width: 1px; height: 28px; background: var(--g200); }
-.pa-note { font-size: 13px; color: var(--g500); max-width: 320px; line-height: 1.5; text-align: left; }
-.setup-note {
-  font-size: 13px; color: var(--g400); margin-bottom: 36px;
-  display: flex; align-items: center; justify-content: center; gap: 6px;
-}
-.setup-note-icon { color: var(--teal); }
-.p-hero-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-.trust-row { display: flex; align-items: center; justify-content: center; gap: 28px; margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--g100); flex-wrap: wrap; }
-.trust-item { font-size: 13px; font-weight: 500; color: var(--g400); display: flex; align-items: center; gap: 6px; }
-.ti-check { color: var(--green); }
+.annual-banner strong { color: var(--blue); }
+.annual-banner-ico { color: var(--teal); flex-shrink: 0; }
 
 /* ── PACKAGES ─────────────────────────────── */
-#packages { padding: 80px 0 0; }
+#packages { padding: 20px 0 80px; }
 .pkg-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .pkg-card {
   background: var(--white); border: 1.5px solid var(--g200);
-  border-radius: var(--r3); padding: 30px 26px;
+  border-radius: var(--r3); padding: 32px 26px;
   box-shadow: var(--s2); position: relative;
   display: flex; flex-direction: column;
   transition: transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s cubic-bezier(.16,1,.3,1);
 }
-.pkg-card:hover { transform: translateY(-8px); box-shadow: var(--s4); }
+.pkg-card:hover { transform: translateY(-6px); box-shadow: var(--s4); }
 .pkg-card.featured { border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue), var(--s3); }
 .popular-badge {
   position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
@@ -118,17 +108,26 @@ h1.p-hero-h {
   box-shadow: 0 2px 10px rgba(0,114,255,.3);
 }
 .pkg-name { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .8px; color: var(--teal); margin-bottom: 10px; }
-.pkg-tagline { font-size: 18px; font-weight: 700; line-height: 1.3; color: var(--text); margin-bottom: 12px; }
-.pkg-who { font-size: 13px; line-height: 1.65; color: var(--g500); margin-bottom: 22px; }
-@media (min-width: 1101px) { .pkg-tagline { min-height: 71px; } .pkg-who { min-height: 108px; } }
+.pkg-price-row { display: flex; align-items: baseline; gap: 6px; margin-bottom: 4px; }
+.pkg-price { font-size: 44px; font-weight: 800; letter-spacing: -1.5px; color: var(--text); line-height: 1; }
+.pkg-price-unit { font-size: 15px; font-weight: 500; color: var(--g400); }
+.pkg-from { font-size: 12px; font-weight: 600; color: var(--g400); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 4px; }
+.pkg-tagline { font-size: 14px; font-weight: 500; line-height: 1.5; color: var(--g500); margin: 14px 0 20px; min-height: 42px; }
+.pkg-calls {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 11px 14px; border-radius: var(--r1);
+  background: var(--g50); border: 1px solid var(--g100);
+  margin-bottom: 20px;
+}
+.pkg-calls-label { font-size: 11px; font-weight: 600; color: var(--g400); text-transform: uppercase; letter-spacing: .4px; }
+.pkg-calls-value { font-size: 14px; font-weight: 700; color: var(--text); }
 .pkg-divider { border: none; border-top: 1px solid var(--g100); margin-bottom: 18px; }
-.pkg-features { list-style: none; display: flex; flex-direction: column; gap: 9px; margin-bottom: 26px; flex: 1; }
+.pkg-includes-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--g400); margin-bottom: 12px; }
+.pkg-features { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 26px; flex: 1; padding: 0; }
 .pkg-features li { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; color: var(--g700); line-height: 1.5; }
-.pf-check { color: var(--blue); flex-shrink: 0; margin-top: 1px; }
+.pf-check { color: var(--blue); flex-shrink: 0; margin-top: 2px; }
 .pf-check.green { color: var(--green); }
-.pkg-volume { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: var(--r1); background: var(--g50); border: 1px solid var(--g100); margin-bottom: 20px; }
-.pv-label { font-size: 11px; font-weight: 600; color: var(--g400); text-transform: uppercase; letter-spacing: .4px; }
-.pv-value { font-size: 14px; font-weight: 700; color: var(--text); }
+.pf-check.gold { color: #d4af37; }
 .pkg-cta { width: 100%; padding: 13px; font-size: 14px; font-weight: 700; border-radius: var(--r2); cursor: pointer; font-family: 'Poppins', sans-serif; transition: all .2s; border: none; text-decoration: none; display: inline-block; text-align: center; }
 .pkg-cta-primary { color: var(--white); background: var(--grad); box-shadow: 0 3px 14px rgba(0,114,255,.3); }
 .pkg-cta-primary:hover { opacity: .92; transform: translateY(-1px); }
@@ -137,58 +136,57 @@ h1.p-hero-h {
 .pkg-cta-dark { color: var(--white); background: rgba(255,255,255,.12); border: 1.5px solid rgba(255,255,255,.2); }
 .pkg-cta-dark:hover { background: rgba(255,255,255,.2); }
 
-/* ── COMPARISON ───────────────────────────── */
-#compare { padding: 100px 0; }
-.compare-note { font-size: 13px; color: var(--g400); margin-bottom: 32px; }
-.table-wrap { overflow-x: auto; border-radius: var(--r3); border: 1px solid var(--g200); box-shadow: var(--s2); }
-table { width: 100%; border-collapse: collapse; min-width: 720px; }
-thead tr { background: var(--grad); }
-th { padding: 16px 20px; font-size: 13px; font-weight: 700; color: var(--white); text-align: left; }
-th.ft-col { color: rgba(255,255,255,.85); font-weight: 600; }
-tbody tr { border-bottom: 1px solid var(--g100); }
-tbody tr:last-child { border-bottom: none; }
-tbody tr:hover { background: var(--g50); }
-tbody tr.group-header td { background: var(--g50); padding: 10px 20px 8px; }
-.group-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .7px; color: var(--g400); }
-td { padding: 13px 20px; font-size: 13px; color: var(--g700); vertical-align: middle; }
-td:first-child { font-weight: 500; color: var(--text); }
-.check-y { color: var(--blue); display: inline-flex; align-items: center; }
-.addon-tag { font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 100px; background: #eff6ff; color: #1d4ed8; }
-.highlight-col { background: #f0f9ff; }
-thead th.highlight-col { background: rgba(255,255,255,.18); color: #fff; }
-.pkg-price { font-size: 34px; font-weight: 800; letter-spacing: -1px; color: var(--text); line-height: 1.1; }
-.pkg-price span { font-size: 14px; font-weight: 500; color: var(--g500); letter-spacing: 0; }
-.pkg-setup { font-size: 12px; color: var(--g500); margin: 4px 0 18px; }
-.addon-price { font-size: 18px; font-weight: 800; color: var(--text); margin: 2px 0 10px; }
-.addon-price small { display:block; font-size: 12px; font-weight: 500; color: var(--g500); margin-top: 2px; }
+/* ── TRUST STRIP ──────────────────────────── */
+.trust-strip { padding: 36px 0; border-top: 1px solid var(--g100); border-bottom: 1px solid var(--g100); background: var(--white); }
+.trust-strip-inner { display: flex; justify-content: center; align-items: center; gap: 36px; flex-wrap: wrap; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.trust-strip-item { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; color: var(--g500); }
+.trust-strip-item svg { color: var(--green); flex-shrink: 0; }
+
+/* ── ALL-PLANS INCLUDE ────────────────────── */
+#plans-include { padding: 60px 0 100px; }
+.inc-box {
+  background: var(--white); border: 1px solid var(--g200);
+  border-radius: var(--r3); padding: 40px 44px;
+  box-shadow: var(--s1);
+}
+.inc-title { font-size: 20px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+.inc-sub { font-size: 14px; color: var(--g500); margin-bottom: 28px; }
+.inc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px 24px; }
+.inc-item { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: var(--g700); line-height: 1.5; }
+.inc-ico { color: var(--teal); flex-shrink: 0; margin-top: 2px; }
 
 /* ── ADD-ONS ──────────────────────────────── */
 #addons { padding: 100px 0; background: var(--g50); border-top: 1px solid var(--g100); border-bottom: 1px solid var(--g100); }
-.addon-intro { font-size: 16px; line-height: 1.7; color: var(--g500); max-width: 620px; margin-bottom: 52px; }
-.addons-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.addon-card { background: var(--white); border: 1px solid var(--g200); border-radius: var(--r3); padding: 26px; box-shadow: var(--s1); transition: transform .3s cubic-bezier(.16,1,.3,1), box-shadow .3s; }
-.addon-card:hover { transform: translateY(-5px); box-shadow: var(--s3); }
-.addon-icon { width: 44px; height: 44px; border-radius: var(--r2); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
-.addon-name { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
-.addon-desc { font-size: 13px; line-height: 1.65; color: var(--g500); margin-bottom: 14px; }
-.addon-avail { font-size: 12px; font-weight: 600; color: var(--teal); }
+.addon-intro { font-size: 16px; line-height: 1.7; color: var(--g500); max-width: 640px; margin-bottom: 48px; }
+.addons-table {
+  background: var(--white); border: 1px solid var(--g200);
+  border-radius: var(--r3); overflow: hidden; box-shadow: var(--s1);
+}
+.addon-row {
+  display: grid; grid-template-columns: 1fr 180px 200px;
+  padding: 20px 28px; align-items: center;
+  border-bottom: 1px solid var(--g100);
+  transition: background .2s;
+}
+.addon-row:last-child { border-bottom: none; }
+.addon-row:hover { background: var(--g50); }
+.addon-row-main { display: flex; align-items: center; gap: 16px; }
+.addon-ico-box { width: 40px; height: 40px; border-radius: var(--r2); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.addon-row-name { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+.addon-row-desc { font-size: 13px; color: var(--g500); line-height: 1.5; }
+.addon-row-price { font-size: 16px; font-weight: 800; color: var(--text); letter-spacing: -.3px; }
+.addon-row-price span { font-size: 12px; font-weight: 500; color: var(--g400); }
+.addon-row-avail { font-size: 12px; font-weight: 600; color: var(--teal); text-align: right; }
 
-/* ── ONBOARDING ───────────────────────────── */
-#onboarding { padding: 100px 0; }
-.onboard-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
-.onboard-steps { display: flex; flex-direction: column; gap: 0; }
-.onboard-step { display: flex; gap: 20px; padding-bottom: 32px; position: relative; }
-.onboard-step:not(:last-child)::before { content: ''; position: absolute; left: 17px; top: 38px; width: 2px; bottom: 0; background: var(--g200); }
-.step-num-circle { width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; background: var(--teal-bg); color: var(--teal); border: 1.5px solid rgba(0,198,255,.3); position: relative; z-index: 1; }
-.os-title { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 5px; }
-.os-desc { font-size: 13px; line-height: 1.65; color: var(--g500); }
-.onboard-info-cards { display: flex; flex-direction: column; gap: 16px; }
-.oi-card { background: var(--white); border: 1px solid var(--g200); border-radius: var(--r3); padding: 24px; box-shadow: var(--s1); transition: transform .3s, box-shadow .3s; }
-.oi-card:hover { transform: translateX(6px); box-shadow: var(--s3); }
-.oi-card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
-.oi-card-ico { width: 38px; height: 38px; border-radius: var(--r2); display: flex; align-items: center; justify-content: center; }
-.oi-card-title { font-size: 15px; font-weight: 700; color: var(--text); }
-.oi-card-body { font-size: 13px; line-height: 1.65; color: var(--g500); }
+/* ── CALL USAGE ───────────────────────────── */
+#usage { padding: 100px 0; }
+.usage-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.usage-card { background: var(--white); border: 1px solid var(--g200); border-radius: var(--r3); padding: 32px; box-shadow: var(--s1); }
+.usage-card h3 { font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
+.usage-card h3 svg { color: var(--teal); }
+.usage-card ul { list-style: none; display: flex; flex-direction: column; gap: 12px; padding: 0; }
+.usage-card li { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--g700); line-height: 1.55; }
+.usage-card li svg { color: var(--blue); flex-shrink: 0; margin-top: 3px; }
 
 /* ── FAQ ─────────────────────────────────── */
 #faq { padding: 100px 0; background: var(--g50); border-top: 1px solid var(--g100); }
@@ -222,28 +220,28 @@ thead th.highlight-col { background: rgba(255,255,255,.18); color: #fff; }
 .cta-btn-b:hover { background: rgba(255,255,255,.24); }
 .cta-small { font-size: 13px; color: rgba(255,255,255,.55); margin-top: 20px; position: relative; z-index: 2; }
 
-@media (max-width: 1100px) { .pkg-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 1100px) { .pkg-grid { grid-template-columns: repeat(2, 1fr); } .inc-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 960px) {
-  #p-hero { padding: 110px 24px 60px; }
+  #p-hero { padding: 110px 24px 50px; }
   .pkg-grid { grid-template-columns: 1fr; }
-  .addons-grid { grid-template-columns: 1fr 1fr; }
-  .onboard-layout { grid-template-columns: 1fr; gap: 40px; }
+  .inc-grid { grid-template-columns: repeat(2, 1fr); }
+  .inc-box { padding: 28px 24px; }
+  .addon-row { grid-template-columns: 1fr; gap: 12px; padding: 20px; }
+  .addon-row-avail { text-align: left; }
+  .usage-grid { grid-template-columns: 1fr; gap: 20px; }
   .faq-layout { grid-template-columns: 1fr; gap: 36px; }
   .faq-left { position: static; }
   #cta { padding: 80px 24px; }
   .cta-box { padding: 52px 28px; }
 }
 @media (max-width: 600px) {
-  .addons-grid { grid-template-columns: 1fr; }
-  .price-anchor { flex-direction: column; gap: 10px; }
-  .pa-sep { display: none; }
+  .inc-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
 <body>
 
 <div class="scroll-progress" id="scrollProgress"></div>
-
 
 <!-- NAV -->
 <nav id="nav">
@@ -271,193 +269,161 @@ thead th.highlight-col { background: rgba(255,255,255,.18); color: #fff; }
 
 <!-- HERO -->
 <section id="p-hero">
-  <div class="p-hero-badge"><div class="badge-dot"></div>Transparent, Flexible Pricing</div>
-  <h1 class="p-hero-h">Find the Right Plan<br>for <span class="grad-text">Your Clinic</span></h1>
-  <p class="p-hero-sub">Simple monthly plans with a one-time setup fee. Choose month-to-month, or go annual and setup is free.</p>
+  <div class="p-hero-badge"><div class="badge-dot"></div>Simple, Transparent Pricing</div>
+  <h1 class="p-hero-h">One platform.<br><span class="grad-text">Four plans to grow with.</span></h1>
+  <p class="p-hero-sub">Communications, CRM, Assistant, Automations, and Commerce — pick the plan that fits where your clinic is today, upgrade as you grow.</p>
 
-  <div class="price-anchor reveal">
-    <div class="pa-main">Plans starting at $399<span>/month</span></div>
-    <div class="pa-sep"></div>
-    <div class="pa-note">One-time setup from $500 — <strong>free with an annual contract.</strong> Every plan comes with a 30-day satisfaction guarantee.</div>
-  </div>
-
-  <p class="setup-note reveal d1" style="margin-top:14px">
-    <svg class="setup-note-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
-    <strong>The math:</strong>&nbsp;at industry-average appointment values, recovering just 2–3 missed patients a month covers the plan. <a href="index.html#roi" style="color:var(--blue);font-weight:600;text-decoration:none">Run your clinic's numbers →</a>
-  </p>
-
-  <p class="setup-note reveal d1">
-    <svg class="setup-note-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-    The one-time setup fee covers AI configuration, workflow setup, knowledge base build, and launch support. It is never added to your monthly price.
-  </p>
-
-  <div class="p-hero-ctas reveal d2">
-    <a href="https://www.nashboss.com/anashi-fomrs" target="_blank" rel="noopener" class="btn-hero-a">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-      Request a Demo
-    </a>
-    <a href="about.html#contact" class="btn-hero-b">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
-      Talk to Sales
-    </a>
-  </div>
-
-  <div class="trust-row reveal d3">
-    <div class="trust-item"><span class="ti-check">✓</span> Transparent pricing</div>
-    <div class="trust-item"><span class="ti-check">✓</span> Month-to-month or annual</div>
-    <div class="trust-item"><span class="ti-check">✓</span> 30-day satisfaction guarantee</div>
-    <div class="trust-item"><span class="ti-check">✓</span> HIPAA-ready · BAA included</div>
+  <div class="annual-banner reveal">
+    <svg class="annual-banner-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+    Save up to <strong>$2,000</strong> with an annual contract — <strong>$0 setup fee</strong>
   </div>
 </section>
 
 <!-- PACKAGES -->
 <section id="packages">
   <div class="sec-wrap">
-    <div class="sec-head reveal">
-      <div class="sec-ey">Plans</div>
-      <h2 class="sec-h">Choose the plan that fits<br><span class="grad-text">where your clinic is today.</span></h2>
-      <p class="sec-sub">Every plan includes the dashboard, action inbox, call summaries &amp; recordings, email notifications, schedule import and a BAA. Upgrade as your clinic grows.</p>
-    </div>
-
     <div class="pkg-grid">
 
+      <!-- STARTER -->
       <div class="pkg-card reveal">
         <div class="pkg-name">Starter</div>
-        <div class="pkg-tagline">Start handling calls without adding staff</div>
-        <div class="pkg-who">For smaller clinics starting with one AI workflow: answering calls or confirming appointments.</div>
-        <div class="pkg-price">$399<span>/mo</span></div>
-        <div class="pkg-setup">+ $500 one-time setup · free on annual</div>
+        <div class="pkg-price-row">
+          <span class="pkg-price">$399</span>
+          <span class="pkg-price-unit">/ month</span>
+        </div>
+        <div class="pkg-tagline">Start handling calls without hiring more front-desk staff.</div>
+
+        <div class="pkg-calls">
+          <span class="pkg-calls-label">AI Calls</span>
+          <span class="pkg-calls-value">400 / mo</span>
+        </div>
+
         <hr class="pkg-divider">
+        <div class="pkg-includes-label">Includes</div>
         <ul class="pkg-features">
-          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>1 AI workflow: inbound <em>or</em> reminder calls</span></li>
-          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Dashboard + action inbox</li>
-          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Call summaries &amp; recordings</li>
-          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Answers FAQs from your knowledge base</li>
+          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Communications — 1 workflow</li>
+          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Dashboard, action inbox, recordings</li>
           <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>English &amp; Spanish</li>
-          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>2 users · Standard support</li>
+          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>2 users</li>
+          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Standard support</li>
         </ul>
         <a href="https://www.nashboss.com/anashi-fomrs" target="_blank" rel="noopener" class="pkg-cta pkg-cta-outline">Request a Demo</a>
       </div>
 
-      <div class="pkg-card featured reveal d1">
-        <div class="popular-badge">Most Popular</div>
+      <!-- GROWTH -->
+      <div class="pkg-card reveal d1">
         <div class="pkg-name">Growth</div>
-        <div class="pkg-tagline">Run inbound and outbound AI from one place</div>
-        <div class="pkg-who">For busy clinics that want every call answered and every appointment confirmed.</div>
-        <div class="pkg-price">$799<span>/mo</span></div>
-        <div class="pkg-setup">+ $1,000 one-time setup · free on annual</div>
-        <hr class="pkg-divider" style="border-color:#bfdbfe">
+        <div class="pkg-price-row">
+          <span class="pkg-price">$799</span>
+          <span class="pkg-price-unit">/ month</span>
+        </div>
+        <div class="pkg-tagline">Communications + CRM in one place as your clinic scales.</div>
+
+        <div class="pkg-calls">
+          <span class="pkg-calls-label">AI Calls</span>
+          <span class="pkg-calls-value">1,000 / mo</span>
+        </div>
+
+        <hr class="pkg-divider">
+        <div class="pkg-includes-label">Everything in Starter, plus</div>
         <ul class="pkg-features">
-          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span>Inbound <strong>+</strong> reminder calls</span></li>
-          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Live transfer to your staff</li>
-          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Live call window — watch and take any call</li>
-          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>7 languages, auto-detected</li>
-          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Dashboard + action inbox</li>
-          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Call summaries &amp; recordings</li>
-          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>4 users · Standard support</li>
+          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>All Communications workflows</li>
+          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>CRM — Contacts &amp; Calendar</li>
+          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Web Chat embed</li>
+          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>All 7 languages</li>
+          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>4 users</li>
+        </ul>
+        <a href="https://www.nashboss.com/anashi-fomrs" target="_blank" rel="noopener" class="pkg-cta pkg-cta-outline">Request a Demo</a>
+      </div>
+
+      <!-- PRO (featured) -->
+      <div class="pkg-card featured reveal d2">
+        <div class="popular-badge">Best Value</div>
+        <div class="pkg-name" style="color:var(--blue)">Pro</div>
+        <div class="pkg-price-row">
+          <span class="pkg-price">$1,299</span>
+          <span class="pkg-price-unit">/ month</span>
+        </div>
+        <div class="pkg-tagline">Complete platform — Tasks, Automations, and Assistant built in.</div>
+
+        <div class="pkg-calls" style="background:#eff6ff;border-color:#bfdbfe">
+          <span class="pkg-calls-label">AI Calls</span>
+          <span class="pkg-calls-value">2,500 / mo</span>
+        </div>
+
+        <hr class="pkg-divider" style="border-color:#bfdbfe">
+        <div class="pkg-includes-label">Everything in Growth, plus</div>
+        <ul class="pkg-features">
+          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Tasks &amp; Pipelines</li>
+          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Automations engine</li>
+          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Anashi Assistant <em style="color:var(--g400);font-style:normal;font-size:11px">· built in</em></li>
+          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>SMS Reminders &amp; AI Texting</li>
+          <li><svg class="pf-check green" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Priority support · 8 users</li>
         </ul>
         <a href="https://www.nashboss.com/anashi-fomrs" target="_blank" rel="noopener" class="pkg-cta pkg-cta-primary">Request a Demo</a>
       </div>
 
-      <div class="pkg-card reveal d2">
-        <div class="pkg-name">Pro</div>
-        <div class="pkg-tagline">The complete AI front desk</div>
-        <div class="pkg-who">For busy clinics that want to win back missed appointments and let AI answer patient texts too.</div>
-        <div class="pkg-price">$1,299<span>/mo</span></div>
-        <div class="pkg-setup">+ $2,000 one-time setup · free on annual</div>
-        <hr class="pkg-divider">
-        <ul class="pkg-features">
-          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Everything in Growth</li>
-          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Follow-Up calls for missed appointments</li>
-          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>AI Texting included — patient texts answered by AI</li>
-          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Priority support</li>
-          <li><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>8 users</li>
-        </ul>
-        <a href="https://www.nashboss.com/anashi-fomrs" target="_blank" rel="noopener" class="pkg-cta pkg-cta-outline">Request a Demo</a>
-      </div>
-
+      <!-- ENTERPRISE -->
       <div class="pkg-card reveal d3" style="background:var(--g900);border-color:var(--g700)">
         <div class="pkg-name" style="color:#67e8f9">Enterprise</div>
-        <div class="pkg-tagline" style="color:var(--white)">Custom AI front desk for multi-location clinics</div>
-        <div class="pkg-who" style="color:rgba(255,255,255,.6)">For healthcare groups, multi-location practices, or clinics with advanced integration, reporting, or compliance requirements.</div>
-        <div class="pkg-price" style="color:var(--white);font-size:26px">From $2,000<span style="color:rgba(255,255,255,.55)">/mo</span></div>
-        <div class="pkg-setup" style="color:rgba(255,255,255,.55)">Custom quote after a free solution review</div>
+        <div class="pkg-from" style="color:rgba(255,255,255,.5)">From</div>
+        <div class="pkg-price-row">
+          <span class="pkg-price" style="color:var(--white)">$2,000</span>
+          <span class="pkg-price-unit" style="color:rgba(255,255,255,.5)">/ month</span>
+        </div>
+        <div class="pkg-tagline" style="color:rgba(255,255,255,.65)">Multi-location clinics and groups with custom needs.</div>
+
+        <div class="pkg-calls" style="background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12)">
+          <span class="pkg-calls-label" style="color:rgba(255,255,255,.5)">AI Calls</span>
+          <span class="pkg-calls-value" style="color:var(--white)">Custom</span>
+        </div>
+
         <hr class="pkg-divider" style="border-color:rgba(255,255,255,.1)">
+        <div class="pkg-includes-label" style="color:rgba(255,255,255,.5)">Everything in Pro, plus</div>
         <ul class="pkg-features">
-          <li style="color:rgba(255,255,255,.8)"><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Everything in Pro</li>
-          <li style="color:rgba(255,255,255,.8)"><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Multi-location groups</li>
-          <li style="color:rgba(255,255,255,.8)"><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Custom integrations with your systems</li>
-          <li style="color:rgba(255,255,255,.8)"><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Custom AI workflows</li>
-          <li style="color:rgba(255,255,255,.8)"><svg class="pf-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Dedicated support</li>
+          <li style="color:rgba(255,255,255,.85)"><svg class="pf-check gold" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Multi-location support</li>
+          <li style="color:rgba(255,255,255,.85)"><svg class="pf-check gold" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Commerce <em style="color:rgba(255,255,255,.5);font-style:normal;font-size:11px">· built in</em></li>
+          <li style="color:rgba(255,255,255,.85)"><svg class="pf-check gold" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Custom integrations &amp; API</li>
+          <li style="color:rgba(255,255,255,.85)"><svg class="pf-check gold" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Dedicated support + SLA</li>
+          <li style="color:rgba(255,255,255,.85)"><svg class="pf-check gold" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Custom users &amp; roles</li>
         </ul>
-        <a href="about.html#contact" class="pkg-cta pkg-cta-dark">Contact Us</a>
+        <a href="about.html#contact" class="pkg-cta pkg-cta-dark">Contact Sales</a>
       </div>
+
     </div>
-    <p class="reveal" style="text-align:center;margin-top:22px;font-size:13px;color:var(--g500)">Every plan includes a call allowance sized to your clinic — details in your proposal.</p>
   </div>
 </section>
 
-<!-- COMPARISON -->
-<section id="compare">
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="trust-strip-inner">
+    <div class="trust-strip-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>HIPAA-ready</div>
+    <div class="trust-strip-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>BAA included</div>
+    <div class="trust-strip-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>AES-256 encryption</div>
+    <div class="trust-strip-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0018 0V5"/><path d="M3 12a9 3 0 0018 0"/></svg>Per-clinic data isolation</div>
+  </div>
+</div>
+
+<!-- ALL PLANS INCLUDE -->
+<section id="plans-include">
   <div class="sec-wrap">
-    <div class="sec-head reveal">
-      <div class="sec-ey">Feature Comparison</div>
-      <h2 class="sec-h">Everything side by side</h2>
-      <p class="sec-sub">Compare what's included in each plan. Add-ons can be added to any plan at any time.</p>
-    </div>
-    <p class="compare-note reveal">✦ Add-on = available on any plan, priced below · Custom = built for your clinic</p>
-
-    <div class="table-wrap reveal">
-      <table>
-        <thead>
-          <tr>
-            <th style="width:30%">Feature</th>
-            <th class="ft-col">Starter</th>
-            <th class="ft-col highlight-col">Growth</th>
-            <th class="ft-col">Pro</th>
-            <th class="ft-col">Enterprise</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="group-header"><td colspan="5"><div class="group-label">Pricing</div></td></tr>
-          <tr><td>Monthly price</td><td>$399</td><td class="highlight-col">$799</td><td>$1,299</td><td>From $2,000</td></tr>
-          <tr><td>One-time setup</td><td>$500</td><td class="highlight-col">$1,000</td><td>$2,000</td><td>Custom</td></tr>
-          <tr><td>Setup with annual contract</td><td>Free</td><td class="highlight-col">Free</td><td>Free</td><td>Custom</td></tr>
-
-          <tr class="group-header"><td colspan="5"><div class="group-label">AI Calling</div></td></tr>
-          <tr><td>Inbound AI receptionist (24/7)</td><td>Choose 1</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Reminder calls + voicemail &amp; auto-retry</td><td>Choose 1</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Follow-Up calls for missed appointments</td><td>—</td><td class="highlight-col">—</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Answers FAQs (insurance, payments, hours)</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>AI message taking</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Live transfer to your staff</td><td>—</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Live call window — watch and take any call</td><td>—</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Callers recognized by number — confirm, cancel or move by phone</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Languages (auto-detected)</td><td>English &amp; Spanish</td><td class="highlight-col">7</td><td>7</td><td>7</td></tr>
-
-          <tr class="group-header"><td colspan="5"><div class="group-label">Platform</div></td></tr>
-          <tr><td>Dashboard &amp; action inbox</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Call summaries, transcripts &amp; recordings</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Email notifications &amp; reports</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Schedule import (CSV, Excel, Open Dental)</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>Roles, permissions &amp; activity log</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-          <tr><td>HIPAA-ready, BAA included</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-
-          <tr class="group-header"><td colspan="5"><div class="group-label">Texting</div></td></tr>
-          <tr><td>SMS Reminders — text confirmations, reply 1 or YES</td><td><span class="addon-tag">Add-on</span></td><td class="highlight-col"><span class="addon-tag">Add-on</span></td><td>✓</td><td>✓</td></tr>
-          <tr><td>AI Texting — two-way texts answered by AI</td><td><span class="addon-tag">Add-on</span></td><td class="highlight-col"><span class="addon-tag">Add-on</span></td><td>✓</td><td>✓</td></tr>
-
-          <tr class="group-header"><td colspan="5"><div class="group-label">Integrations</div></td></tr>
-          <tr><td>Keep your number (call forwarding)</td><td>✓</td><td class="highlight-col">✓</td><td>✓</td><td>✓</td></tr>
-                    <tr><td>Direct SIP connection</td><td><span class="addon-tag">Add-on</span></td><td class="highlight-col"><span class="addon-tag">Add-on</span></td><td><span class="addon-tag">Add-on</span></td><td><span class="addon-tag">Add-on</span></td></tr>
-          <tr><td>Custom integrations &amp; API</td><td>—</td><td class="highlight-col">—</td><td>—</td><td>✓</td></tr>
-
-          <tr class="group-header"><td colspan="5"><div class="group-label">Access &amp; Support</div></td></tr>
-          <tr><td>Users included</td><td>2</td><td class="highlight-col">4</td><td>8</td><td>Custom</td></tr>
-          <tr><td>Support</td><td>Standard</td><td class="highlight-col">Standard</td><td>Priority</td><td>Dedicated</td></tr>
-          <tr><td>Locations</td><td>1</td><td class="highlight-col">1</td><td>1</td><td>Multiple</td></tr>
-        </tbody>
-      </table>
+    <div class="inc-box reveal">
+      <div class="inc-title">Every plan includes</div>
+      <div class="inc-sub">The essentials you need from day one — no hidden fees for core features.</div>
+      <div class="inc-grid">
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Anashi Voice engine</div>
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Dashboard &amp; action inbox</div>
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Call recordings &amp; summaries</div>
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Live call window</div>
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Appointment reminders</div>
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Follow-up calls</div>
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Appointment import</div>
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Knowledge base</div>
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Messages page</div>
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Role-based permissions</div>
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Standard reports</div>
+        <div class="inc-item"><svg class="inc-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>Call summaries by email</div>
+      </div>
     </div>
   </div>
 </section>
@@ -466,111 +432,138 @@ thead th.highlight-col { background: rgba(255,255,255,.18); color: #fff; }
 <section id="addons">
   <div class="sec-wrap">
     <div class="sec-head reveal">
-      <div class="sec-ey">Add-ons &amp; Modules</div>
-      <h2 class="sec-h"><span class="grad-text">Expand when you're ready.</span></h2>
+      <div class="sec-ey">Add-ons</div>
+      <h2 class="sec-h">Unlock more as you need it.</h2>
     </div>
-    <p class="addon-intro reveal">Every plan is a starting point. Add what your clinic needs, when it needs it — no need to upgrade your whole plan.</p>
+    <p class="addon-intro reveal">Every plan is a starting point. Add modules on top of any plan — no need to upgrade your entire tier just to unlock one capability.</p>
 
-    <div class="addons-grid">
-      <div class="addon-card reveal">
-        <div class="addon-icon" style="background:var(--green-bg)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
-        <div class="addon-name">SMS Reminders</div>
-        <div class="addon-price">$79/mo<small>1,000 messages/month + $199 one-time carrier registration</small></div>
-        <div class="addon-desc">Text reminders alongside calls. Patients reply 1 or YES to confirm, a text goes out when a call isn't answered, and STOP is handled automatically.</div>
-        <div class="addon-avail">Starter &amp; Growth · Included in Pro</div>
+    <div class="addons-table reveal">
+
+      <div class="addon-row">
+        <div class="addon-row-main">
+          <div class="addon-ico-box" style="background:var(--teal-bg)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/></svg></div>
+          <div>
+            <div class="addon-row-name">Anashi Assistant</div>
+            <div class="addon-row-desc">Team-facing AI chat — ask about contacts, calendar, tasks, reports.</div>
+          </div>
+        </div>
+        <div class="addon-row-price">$99<span> / mo</span></div>
+        <div class="addon-row-avail">Starter &amp; Growth · Built in on Pro+</div>
       </div>
-      <div class="addon-card reveal d1">
-        <div class="addon-icon" style="background:#fef9c3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ca8a04" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
-        <div class="addon-name">AI Texting</div>
-        <div class="addon-price">$149/mo<small>includes SMS Reminders · + $199 one-time carrier registration</small></div>
-        <div class="addon-desc">Patients text your clinic number and AI answers from your knowledge base. All texts in one Messages page — your team can take over any conversation and hand it back.</div>
-        <div class="addon-avail">Starter &amp; Growth · Included in Pro</div>
+
+      <div class="addon-row">
+        <div class="addon-row-main">
+          <div class="addon-ico-box" style="background:var(--green-bg)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3H8M12 11v6M9 14h6"/></svg></div>
+          <div>
+            <div class="addon-row-name">Commerce</div>
+            <div class="addon-row-desc">Send payment links, quotes, and invoices from calls, chat, or SMS.</div>
+          </div>
+        </div>
+        <div class="addon-row-price">$149<span> / mo</span></div>
+        <div class="addon-row-avail">Growth &amp; Pro · Built in on Enterprise</div>
       </div>
-      <div class="addon-card reveal d2">
-        <div class="addon-icon" style="background:#f3e8ff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
-        <div class="addon-name">Extra Languages</div>
-        <div class="addon-price">$99/mo</div>
-        <div class="addon-desc">Add Persian, French, German, Russian and Arabic to Starter. Growth and Pro include all 7 languages.</div>
-        <div class="addon-avail">Add-on for Starter</div>
+
+      <div class="addon-row">
+        <div class="addon-row-main">
+          <div class="addon-ico-box" style="background:#fef9c3"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ca8a04" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+          <div>
+            <div class="addon-row-name">SMS Reminders</div>
+            <div class="addon-row-desc">Automated appointment reminders by text with opt-out handling.</div>
+          </div>
+        </div>
+        <div class="addon-row-price">$79<span> / mo</span></div>
+        <div class="addon-row-avail">All plans</div>
       </div>
-      <div class="addon-card reveal">
-        <div class="addon-icon" style="background:var(--g100)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--g600)" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
-        <div class="addon-name">Priority Support</div>
-        <div class="addon-price">$199/mo</div>
-        <div class="addon-desc">Faster response times and a priority line to our team.</div>
-        <div class="addon-avail">Starter &amp; Growth · Included in Pro</div>
+
+      <div class="addon-row">
+        <div class="addon-row-main">
+          <div class="addon-ico-box" style="background:#fef3c7"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
+          <div>
+            <div class="addon-row-name">AI Texting</div>
+            <div class="addon-row-desc">Two-way AI conversations by SMS — patients text, AI replies.</div>
+          </div>
+        </div>
+        <div class="addon-row-price">$149<span> / mo</span></div>
+        <div class="addon-row-avail">All plans · Built in on Pro+</div>
       </div>
-      <div class="addon-card reveal d1">
-        <div class="addon-icon" style="background:#fff7ed"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
-        <div class="addon-name">Extra Users</div>
-        <div class="addon-price">$25/mo<small>per user</small></div>
-        <div class="addon-desc">Add more staff or admin users. Access is scoped per role to keep patient data controlled.</div>
-        <div class="addon-avail">Available on all plans</div>
+
+      <div class="addon-row">
+        <div class="addon-row-main">
+          <div class="addon-ico-box" style="background:#f3e8ff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+          <div>
+            <div class="addon-row-name">Extra Languages</div>
+            <div class="addon-row-desc">Add Persian, French, German, Russian, or Arabic to Starter.</div>
+          </div>
+        </div>
+        <div class="addon-row-price">$99<span> / mo</span></div>
+        <div class="addon-row-avail">Starter only · Included on Growth+</div>
       </div>
-      <div class="addon-card reveal d2">
-        <div class="addon-icon" style="background:var(--teal-bg)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></div>
-        <div class="addon-name">Direct SIP Connection</div>
-        <div class="addon-price">$750<small>one-time</small></div>
-        <div class="addon-desc">Connect Anashi directly to your phone system. Standard call forwarding is always free.</div>
-        <div class="addon-avail">Available on all plans</div>
+
+      <div class="addon-row">
+        <div class="addon-row-main">
+          <div class="addon-ico-box" style="background:#fff7ed"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+          <div>
+            <div class="addon-row-name">Extra User</div>
+            <div class="addon-row-desc">Add additional staff or admin users beyond what your plan includes.</div>
+          </div>
+        </div>
+        <div class="addon-row-price">$25<span> / mo</span></div>
+        <div class="addon-row-avail">All plans</div>
       </div>
+
+      <div class="addon-row">
+        <div class="addon-row-main">
+          <div class="addon-ico-box" style="background:var(--teal-bg)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <div>
+            <div class="addon-row-name">Direct SIP Connection</div>
+            <div class="addon-row-desc">Connect Anashi to your existing clinic phone system via SIP.</div>
+          </div>
+        </div>
+        <div class="addon-row-price">$750<span> · one-time</span></div>
+        <div class="addon-row-avail">All plans</div>
+      </div>
+
+      <div class="addon-row">
+        <div class="addon-row-main">
+          <div class="addon-ico-box" style="background:#fee2e2"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div>
+            <div class="addon-row-name">Priority Support</div>
+            <div class="addon-row-desc">Faster response times and a named support contact.</div>
+          </div>
+        </div>
+        <div class="addon-row-price">$199<span> / mo</span></div>
+        <div class="addon-row-avail">Starter &amp; Growth · Included on Pro+</div>
+      </div>
+
     </div>
   </div>
 </section>
 
-<!-- ONBOARDING -->
-<section id="onboarding">
+<!-- CALL USAGE -->
+<section id="usage">
   <div class="sec-wrap">
-    <div class="onboard-layout">
-      <div>
-        <div class="sec-ey reveal-slide-l">Setup &amp; Onboarding</div>
-        <h2 class="sec-h reveal-slide-l">From signed agreement<br>to <span class="grad-text">live in 2–4 weeks.</span></h2>
-        <p class="sec-sub reveal-slide-l" style="margin-bottom:0">A one-time onboarding fee covers everything needed to configure and launch your AI front desk — AI workflow setup, knowledge base build, phone line configuration, testing, and go-live support.</p>
-        <div class="reveal-slide-l d1" style="margin-top:20px;padding:16px 20px;background:var(--teal-bg);border:1px solid rgba(0,198,255,.25);border-radius:var(--r2);font-size:13px;color:var(--teal);line-height:1.65">
-          <strong>One-time setup: $500 Starter · $1,000 Growth · $2,000 Pro.</strong> Sign an annual contract and setup is free. Enterprise setup is quoted after a free solution review.
-        </div>
-        <div class="onboard-steps" style="margin-top:44px">
-          <div class="onboard-step reveal">
-            <div class="step-num-circle">1</div>
-            <div><div class="os-title">Discovery &amp; Account Setup</div><div class="os-desc">We collect clinic info, configure your account, create users, and prepare the knowledge base content.</div></div>
-          </div>
-          <div class="onboard-step reveal d1">
-            <div class="step-num-circle">2</div>
-            <div><div class="os-title">AI Configuration &amp; Testing</div><div class="os-desc">We configure your AI workflows, test inbound/outbound flows, and fine-tune based on your feedback.</div></div>
-          </div>
-          <div class="onboard-step reveal d2">
-            <div class="step-num-circle">3</div>
-            <div><div class="os-title">Soft Launch &amp; Refinement</div><div class="os-desc">Limited live workflow with real calls. We monitor, gather staff feedback, and resolve any issues.</div></div>
-          </div>
-          <div class="onboard-step reveal d3">
-            <div class="step-num-circle">4</div>
-            <div><div class="os-title">Full Launch &amp; Optimization</div><div class="os-desc">Full workflow live. Staff training, performance review, and your dedicated support contact established.</div></div>
-          </div>
-        </div>
-      </div>
+    <div class="sec-head reveal">
+      <div class="sec-ey">How We Count Calls</div>
+      <h2 class="sec-h">Fair, predictable billing.</h2>
+      <p class="sec-sub">We don't nickel-and-dime short calls or count AI retries against you.</p>
+    </div>
 
-      <div class="onboard-info-cards">
-        <div class="oi-card reveal-slide-r">
-          <div class="oi-card-head">
-            <div class="oi-card-ico" style="background:var(--green-bg)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-            <div class="oi-card-title">What your clinic provides</div>
-          </div>
-          <div class="oi-card-body">Clinic hours, services, providers, insurance info, policies, and FAQs for the knowledge base. Approved responses for common patient questions. Access to your phone system and a schedule export.</div>
-        </div>
-        <div class="oi-card reveal-slide-r d1">
-          <div class="oi-card-head">
-            <div class="oi-card-ico" style="background:var(--teal-bg)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-            <div class="oi-card-title">Flexible terms</div>
-          </div>
-          <div class="oi-card-body">Choose month-to-month, or an annual contract with free setup. Every plan includes a 30-day satisfaction guarantee — details are in your service agreement.</div>
-        </div>
-        <div class="oi-card reveal-slide-r d2">
-          <div class="oi-card-head">
-            <div class="oi-card-ico" style="background:var(--yellow-bg)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--yellow)" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/></svg></div>
-            <div class="oi-card-title">BAA included</div>
-          </div>
-          <div class="oi-card-body">Every plan includes a Business Associate Agreement. We have BAAs in place with our cloud, voice and AI providers. Call recording, the recording notice and text settings are configured to your preferences.</div>
-        </div>
+    <div class="usage-grid">
+      <div class="usage-card reveal">
+        <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>What counts as one call</h3>
+        <ul>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Each AI-answered patient conversation = 1 call</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Retries for one appointment are bundled — still 1 call</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Calls over 10 minutes count as 2</li>
+        </ul>
+      </div>
+      <div class="usage-card reveal d1">
+        <h3><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>What doesn't count</h3>
+        <ul>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Calls under 30 seconds are free</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Hang-ups and wrong numbers don't count</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>We alert you at 80% usage — no surprise overage</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -582,39 +575,43 @@ thead th.highlight-col { background: rgba(255,255,255,.18); color: #fff; }
     <div class="faq-layout">
       <div class="faq-left reveal-slide-l">
         <div class="sec-ey">FAQ</div>
-        <h2 class="sec-h" style="font-size:clamp(24px,2.5vw,36px)">Questions we<br>hear every time.</h2>
-        <p class="faq-left-sub">Can't find what you're looking for? We're happy to walk you through anything on a call.</p>
+        <h2 class="sec-h" style="font-size:clamp(24px,2.5vw,36px)">Common<br>questions.</h2>
+        <p class="faq-left-sub">Need more detail on pricing, setup, or integrations? We'll walk you through everything on a call before you commit.</p>
         <a href="about.html#contact" class="faq-contact-link">Talk to us →</a>
       </div>
 
       <div class="faq-list reveal-slide-r d1">
         <div class="faq-item open">
           <button class="faq-q">Is Anashi HIPAA-ready? Do you sign a BAA?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
-          <div class="faq-a">Yes. Every plan includes a Business Associate Agreement (BAA), and we have BAAs in place with our cloud, voice and AI providers. Inside Anashi, role-based access controls who sees what, and an activity log records every action. We walk through all of it with you before you sign.</div>
+          <div class="faq-a">Yes. Anashi is built HIPAA-ready with AES-256 encryption, per-clinic data isolation, access control, and configurable retention. A Business Associate Agreement (BAA) is included with every plan and signed during onboarding.</div>
         </div>
         <div class="faq-item">
-          <button class="faq-q">Do patients know they're talking to AI?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
-          <div class="faq-a">Yes — and that's by design. Anashi's AI greets callers in a professional, friendly way that accurately represents your clinic. We configure the introduction language with you during onboarding. Transparency builds patient trust, and most patients respond naturally once they understand the AI can help them quickly.</div>
+          <button class="faq-q">What's included in every plan?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">The Anashi Voice engine, dashboard, action inbox, call recordings, summaries, live call window, appointment reminders, follow-up calls, appointment import, knowledge base, Messages page, role-based permissions, and standard reports — on every plan from Starter up.</div>
         </div>
         <div class="faq-item">
-          <button class="faq-q">How long does setup and onboarding take?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
-          <div class="faq-a">A typical launch takes 2 to 4 weeks depending on your package, selected add-ons, integration requirements, and how quickly your clinic can provide the needed information. We'll give you a clear timeline in your proposal.</div>
+          <button class="faq-q">What happens if we exceed the monthly AI call limit?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">We alert you at 80% of your monthly volume. Extra calls are billed at $1.00 (Starter), $0.90 (Growth), or $0.80 (Pro) each. If you're consistently over, we'll move you to a higher plan — no surprise bills.</div>
         </div>
         <div class="faq-item">
-          <button class="faq-q">Can we keep our existing phone number?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
-          <div class="faq-a">Yes. Most clinics simply forward calls to Anashi, so patients keep dialing the number they already know — no new hardware and no extra cost. If you prefer, we can also connect directly to your phone system with the Direct SIP add-on.</div>
+          <button class="faq-q">How does the annual contract discount work?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">Choose an annual contract and we waive the one-time setup fee — which ranges from $500 (Starter) up to $2,000 (Pro). Enterprise setup is quoted separately. Monthly billing remains the same.</div>
         </div>
         <div class="faq-item">
-          <button class="faq-q">What if we get more calls than expected?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
-          <div class="faq-a">Your service never stops — Anashi keeps answering every call. We monitor your usage and let you know early if your clinic is growing beyond its plan, then recommend the option that fits best. No surprise bills.</div>
+          <button class="faq-q">Can Anashi connect to our existing phone number?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">Yes — via the Direct SIP Connection add-on ($750 one-time). By default, Anashi sets up a new dedicated AI number. SIP lets us answer your existing clinic number through your current phone system.</div>
         </div>
         <div class="faq-item">
           <button class="faq-q">What languages does the AI support?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
-          <div class="faq-a">Anashi supports English, Spanish, French, German, Persian, Arabic and Russian, and detects the caller's language automatically. Growth and Pro include all 7 languages. Starter includes English and Spanish, and the other 5 are available as an add-on.</div>
+          <div class="faq-a">Seven languages total: English, Spanish, Persian, French, German, Russian, and Arabic. Starter includes English &amp; Spanish; add the other five for $99/mo. Growth, Pro, and Enterprise include all seven.</div>
         </div>
         <div class="faq-item">
-          <button class="faq-q">Is there a long-term contract?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
-          <div class="faq-a">No long-term commitment is required. Choose month-to-month, or an annual contract with free setup. Every plan comes with a 30-day satisfaction guarantee. Exact terms are in your service agreement, and we review them with you before you sign.</div>
+          <button class="faq-q">Does Anashi work for non-medical businesses?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">Yes. While Anashi is optimized for medical clinics (and includes a BAA), the platform works for any business that handles inbound calls, appointments, and follow-ups. Talk to us about your use case.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How long does onboarding take?<div class="faq-icon"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div></button>
+          <div class="faq-a">Typical launch takes 2 to 4 weeks depending on plan, add-ons, and integrations. We'll give you a clear timeline in your proposal.</div>
         </div>
       </div>
     </div>
@@ -625,13 +622,13 @@ thead th.highlight-col { background: rgba(255,255,255,.18); color: #fff; }
 <section id="cta">
   <div class="cta-box reveal-scale">
     <div class="cta-ey">Get Started</div>
-    <h2 class="cta-h">Ready to reduce front<br>desk workload?</h2>
-    <p class="cta-sub">Request a demo and we'll walk you through the right plan for your clinic — then send a clear proposal before you commit to anything.</p>
+    <h2 class="cta-h">Not sure which plan fits?</h2>
+    <p class="cta-sub">Book a 20-minute demo and we'll recommend the right plan for your clinic — then send a clear proposal before you commit to anything.</p>
     <div class="cta-btns">
       <a href="https://www.nashboss.com/anashi-fomrs" target="_blank" rel="noopener" class="cta-btn-a">Request a Demo</a>
       <a href="about.html#contact" class="cta-btn-b">Talk to Sales</a>
     </div>
-    <p class="cta-small">Transparent pricing · 30-day satisfaction guarantee · HIPAA-ready, BAA included.</p>
+    <p class="cta-small">No online checkout. No commitment until you're ready.</p>
   </div>
 </section>
 
