@@ -2679,6 +2679,145 @@ th.cmp-anashi { font-weight: 800; color: var(--blue) !important; font-size: 14px
 @media (max-width: 720px) { #platform > .sec-wrap > div[style*="grid-template-columns"] { grid-template-columns: 1fr !important; } }
 </style>
 
+<!-- ══ ASSISTANT ══════════════════════════════════ -->
+<section id="assistant">
+  <div class="sec-wrap">
+    <div class="as-layout">
+      <div>
+        <div class="sec-ey reveal">Anashi Assistant</div>
+        <h2 class="sec-h reveal">Your clinic's AI teammate.<br><span class="grad-text">Just ask.</span></h2>
+        <p class="sec-sub reveal">Type it or say it, in any of 7 languages. The Assistant understands, takes action, and reports back. Nothing happens until you tap Yes.</p>
+        <div class="as-caps">
+          <div class="as-cap reveal" data-cap="0">
+            <div class="as-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg></div>
+            <div><div class="as-cap-t">Talk or type</div><div class="as-cap-d">Send a voice note and it's transcribed instantly. Works in English, Spanish, Persian, French, German, Russian, and Arabic.</div></div>
+          </div>
+          <div class="as-cap reveal d1" data-cap="1">
+            <div class="as-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <div><div class="as-cap-t">Takes action, with your OK</div><div class="as-cap-d">Books appointments, texts patients, and creates tasks. Every action shows a Yes/No card first.</div></div>
+          </div>
+          <div class="as-cap reveal d2" data-cap="2">
+            <div class="as-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+            <div><div class="as-cap-t">Instant reports</div><div class="as-cap-d">Ask about no-shows, call volume, or confirmations and get the numbers in seconds.</div></div>
+          </div>
+          <div class="as-cap reveal d3" data-cap="3">
+            <div class="as-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v3M12 20v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M1 12h3M20 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg></div>
+            <div><div class="as-cap-t">Setup guide</div><div class="as-cap-d">Walks your team through configuring Anashi, step by step, right inside the chat.</div></div>
+          </div>
+        </div>
+        <div class="as-note reveal">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          Only sees your clinic's own data. Built in on <a href="pricing.html">Pro and Enterprise</a>.
+        </div>
+      </div>
+
+      <div class="as-phone reveal-slide-r">
+        <div class="as-win">
+          <div class="as-head">
+            <div class="as-avatar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/></svg></div>
+            <div><div class="as-head-t">Anashi Assistant</div><div class="as-head-s"><span class="as-dot"></span>Online</div></div>
+          </div>
+          <div class="as-chat" id="asChat"></div>
+          <div class="as-input">
+            <span>Ask anything, or hold to talk</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v5"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#assistant { padding: 110px 0; }
+.as-layout { display: grid; grid-template-columns: 1fr 1.05fr; gap: 64px; align-items: center; }
+.as-caps { display: flex; flex-direction: column; gap: 8px; margin-top: 28px; }
+.as-cap { display: flex; gap: 14px; padding: 14px 16px; border-radius: var(--r2); border: 1px solid transparent; transition: background .35s, border-color .35s; }
+.as-cap.on { background: var(--teal-bg); border-color: rgba(0,198,255,.3); }
+.as-ico { width: 40px; height: 40px; border-radius: var(--r2); background: var(--g100); color: var(--g500); display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all .35s; }
+.as-cap.on .as-ico { background: var(--grad); color: #fff; }
+.as-cap-t { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+.as-cap-d { font-size: 13px; line-height: 1.6; color: var(--g500); }
+.as-note { display: flex; align-items: center; gap: 8px; margin-top: 22px; font-size: 13px; color: var(--g500); }
+.as-note svg { color: var(--green); flex-shrink: 0; }
+.as-note a { color: var(--blue); font-weight: 600; text-decoration: none; }
+.as-phone { background: var(--g50); border: 1px solid var(--g100); border-radius: var(--r4); padding: 18px; }
+.as-win { background: var(--white); border: 1px solid var(--g200); border-radius: var(--r3); box-shadow: var(--s3); display: flex; flex-direction: column; height: 500px; overflow: hidden; }
+.as-head { display: flex; align-items: center; gap: 10px; padding: 14px 18px; border-bottom: 1px solid var(--g100); }
+.as-avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--grad); display: flex; align-items: center; justify-content: center; }
+.as-head-t { font-size: 14px; font-weight: 700; color: var(--text); }
+.as-head-s { font-size: 11px; color: var(--green); display: flex; align-items: center; gap: 5px; }
+.as-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
+.as-chat { flex: 1; padding: 18px; display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
+.as-input { display: flex; align-items: center; justify-content: space-between; margin: 0 14px 14px; padding: 10px 14px; border: 1px solid var(--g200); border-radius: var(--r2); font-size: 12px; color: var(--g400); }
+.as-msg { opacity: 0; transform: translateY(10px); transition: opacity .45s ease, transform .45s ease; display: flex; }
+.as-msg.in { opacity: 1; transform: none; }
+.as-msg.me { justify-content: flex-end; }
+.as-b { font-size: 13px; line-height: 1.55; padding: 9px 13px; border-radius: 14px; max-width: 85%; }
+.as-msg.me .as-b { background: var(--grad); color: #fff; border-bottom-right-radius: 4px; }
+.as-msg.ai .as-b { background: var(--g50); border: 1px solid var(--g100); color: var(--g700); border-bottom-left-radius: 4px; }
+.as-voice { display: flex; align-items: center; gap: 10px; }
+.as-wave { display: flex; align-items: center; gap: 2px; height: 16px; }
+.as-wave i { width: 3px; background: rgba(255,255,255,.85); border-radius: 2px; animation: asw .9s infinite ease-in-out; }
+@keyframes asw { 0%,100% { height: 4px; } 50% { height: 15px; } }
+.as-msg.me .as-b.as-tr { font-size: 12px; color: var(--g600); font-style: italic; background: var(--white); border: 1px dashed var(--g200); }
+.as-card-l { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .4px; color: var(--g400); margin-bottom: 6px; }
+.as-btns { display: flex; gap: 8px; margin-top: 10px; }
+.as-yes { font-size: 12px; font-weight: 700; padding: 5px 18px; border-radius: 8px; background: var(--grad); color: #fff; }
+.as-no { font-size: 12px; font-weight: 600; padding: 5px 18px; border-radius: 8px; border: 1px solid var(--g200); color: var(--g500); }
+.as-ok { background: var(--green-bg) !important; border-color: transparent !important; color: var(--green) !important; font-weight: 600; }
+.as-stats { display: flex; gap: 18px; }
+.as-sv { font-size: 20px; font-weight: 800; color: var(--text); }
+.as-sl { font-size: 11px; color: var(--g400); }
+@media (max-width: 960px) {
+  .as-layout { grid-template-columns: 1fr; gap: 40px; }
+  .as-win { height: 460px; }
+}
+</style>
+
+<script>
+(function () {
+  const chat = document.getElementById('asChat');
+  if (!chat) return;
+  const caps = document.querySelectorAll('#assistant .as-cap');
+  const wave = '<span class="as-wave"><i></i><i style="animation-delay:.1s"></i><i style="animation-delay:.2s"></i><i style="animation-delay:.3s"></i><i style="animation-delay:.15s"></i><i style="animation-delay:.25s"></i><i style="animation-delay:.05s"></i></span>';
+  const steps = [
+    { cap: 0, me: true, html: '<div class="as-voice">&#9654; ' + wave + '<span style="font-size:11px;opacity:.85">0:06 · Spanish</span></div>' },
+    { cap: 0, me: true, cls: 'as-tr', html: '“Book Maria for a cleaning Thursday morning and text her.”' },
+    { cap: 1, html: '<div class="as-card-l">Ready to do this</div><div style="font-weight:600;color:var(--text)">Maria Rodriguez · Cleaning</div><div style="font-size:12px;color:var(--g500)">Thu, 9:30 AM · Chair 2 · SMS confirmation</div><div class="as-btns"><span class="as-yes">Yes</span><span class="as-no">No</span></div>' },
+    { cap: 1, cls: 'as-ok', html: '✓ Booked and texted Maria.' },
+    { cap: 2, me: true, clear: true, html: 'How many no-shows this week?' },
+    { cap: 2, html: '<div class="as-stats"><div><div class="as-sl">No-shows</div><div class="as-sv">4</div></div><div><div class="as-sl">vs last week</div><div class="as-sv" style="color:var(--green)">−38%</div></div><div><div class="as-sl">Rebooked</div><div class="as-sv">3</div></div></div>' },
+    { cap: 3, me: true, clear: true, html: 'How do I add a new provider?' },
+    { cap: 3, html: 'Go to <b>Calendar → Lanes → Add lane</b>. Want me to open it for you?' }
+  ];
+  let timers = [];
+  function play() {
+    timers.forEach(clearTimeout); timers = [];
+    chat.innerHTML = '';
+    steps.forEach((s, i) => {
+      timers.push(setTimeout(() => {
+        if (s.clear) chat.innerHTML = '';
+        caps.forEach(c => c.classList.toggle('on', +c.dataset.cap === s.cap));
+        const m = document.createElement('div');
+        m.className = 'as-msg ' + (s.me ? 'me' : 'ai');
+        m.innerHTML = '<div class="as-b ' + (s.cls || '') + '">' + s.html + '</div>';
+        chat.appendChild(m);
+        requestAnimationFrame(() => requestAnimationFrame(() => m.classList.add('in')));
+      }, 500 + i * 1800));
+    });
+    timers.push(setTimeout(play, 500 + steps.length * 1800 + 2500));
+  }
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { play(); }
+      else { timers.forEach(clearTimeout); timers = []; }
+    });
+  }, { threshold: 0.35 });
+  io.observe(document.getElementById('assistant'));
+})();
+</script>
+
 <!-- ══ LANGUAGES ══════════════════════════════════ -->
 <section id="languages">
   <div class="lang-wrap">
