@@ -350,7 +350,7 @@ nav.nav-hide { transform: translateY(-100%); }
 
 /* Back-to-top button */
 .back-top {
-  position: fixed; bottom: 28px; right: 28px;
+  position: fixed; bottom: 96px; right: 28px; /* above the website chat button */
   width: 48px; height: 48px; border-radius: 50%;
   background: var(--grad); color: #fff;
   border: none; cursor: pointer;
