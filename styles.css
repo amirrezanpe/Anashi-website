@@ -303,6 +303,8 @@ nav.scrolled {
 }
 .foot-copy a:hover { opacity: .75; }
 .foot-bottom-meta { font-size: 12px; color: var(--g400); display: flex; gap: 18px; }
+.foot-bottom-meta a { color: var(--g400); text-decoration: none; }
+.foot-bottom-meta a:hover { color: var(--teal); }
 
 /* ── RESPONSIVE ──────────────────────────────── */
 @media (max-width: 960px) {
